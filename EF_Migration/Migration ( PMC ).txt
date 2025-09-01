@@ -1,0 +1,76 @@
+#1: create json file 
+
+#2: Package Manager Console (PMC)
+        Tools -> Nuget Package Manager -> Package Manager Console
+
+#3: Package Manager Console (PMC) Tool 
+        Install-Package Microsoft.EntityFrameworkCore.Tools
+
+#4: Install Nuget Page on Project 
+        Microsoft.Extensions.Configuration
+	    Microsoft.Extensions.Configuration.json,
+
+#5: Install Provider in the project 
+            Microsoft.EntityFrameworkCore.SqlServer,
+
+#6: Run Command (Full)
+   
+   Add-Migration [اسم لل migrations]
+
+#7: Remove Migration
+
+   Remove-Migration  (or) Remove-Migration -Force
+
+#8: Update Database
+
+   Update-Database
+
+
+
+
+
+    **********************************************************************************************
+
+
+ # Run Command (Short)
+    Scaffold-DbContext 'Data Source = اسم Server; Initial Catalog = اسم DB ; Integrated Security = SSPI ; TrustServerCertificate = True;' Microsoft.EntityFrameworkCore.SqlServer -f
+    **********************************************************************************************
+
+    # Run Command (Short with Context)
+    Scaffold-DbContext 'Data Source = اسم Server; Initial Catalog = اسم DB ; Integrated Security = SSPI ; TrustServerCertificate = True;' Microsoft.EntityFrameworkCore.SqlServer -f -Context AppDbContext -ContextDir Data -OutputDir Entities
+
+    **********************************************************************************************
+
+    # Run Command (Short with Context and No Pluralization)
+    Scaffold-DbContext 'Data Source = اسم Server; Initial Catalog = اسم DB ; Integrated Security = SSPI ; TrustServerCertificate = True;' Microsoft.EntityFrameworkCore.SqlServer -f -Context AppDbContext -ContextDir Data -OutputDir Entities --no-pluralize
+
+    **********************************************************************************************
+
+    # Run Command (Short with Context and No Pluralization and No Data Annotations)
+    Scaffold-DbContext 'Data Source = اسم Server; Initial Catalog = اسم DB ; Integrated Security = SSPI ; TrustServerCertificate = True;' Microsoft.EntityFrameworkCore.SqlServer -f -Context AppDbContext -ContextDir Data -OutputDir Entities --no-pluralize --no-data-annotations
+
+    **********************************************************************************************
+
+    # Run Command (Short with Context and No Pluralization and No Data Annotations and No OnConfiguring)
+    Scaffold-DbContext 'Data Source = اسم Server; Initial Catalog = اسم DB ; Integrated Security = SSPI ; TrustServerCertificate = True;' Microsoft.EntityFrameworkCore.SqlServer -f -Context AppDbContext -ContextDir Data -OutputDir Entities --no-pluralize --no-data-annotations --no-onconfiguring
+
+    **********************************************************************************************
+
+    # Run Command (Short with Context and No Pluralization and No Data Annotations and No OnConfiguring and No Migrations)
+    Scaffold-DbContext 'Data Source = اسم Server; Initial Catalog = اسم DB ; Integrated Security = SSPI ; TrustServerCertificate = True;' Microsoft.EntityFrameworkCore.SqlServer -f -Context AppDbContext -ContextDir Data -OutputDir Entities --no-pluralize --no-data-annotations --no-onconfiguring --no-migrations
+
+    **********************************************************************************************
+
+    # Run Command (Short with Context and No Pluralization and No Data Annotations and No OnConfiguring and No Migrations and No Foreign Keys)
+    Scaffold-DbContext 'Data Source = اسم Server; Initial Catalog = اسم DB ; Integrated Security = SSPI ; TrustServerCertificate = True;' Microsoft.EntityFrameworkCore.SqlServer -f -Context AppDbContext -ContextDir Data -OutputDir Entities --no-pluralize --no-data-annotations --no-onconfiguring --no-migrations --no-foreign-keys
+
+    **********************************************************************************************
+
+    # Run Command (Short with Context and No Pluralization and No Data Annotations and No OnConfiguring and No Migrations and No Foreign Keys and No Relationships)
+    Scaffold-DbContext 'Data Source = اسم Server; Initial Catalog = اسم DB ; Integrated Security = SSPI ; TrustServerCertificate = True;' Microsoft.EntityFrameworkCore.SqlServer -f -Context AppDbContext -ContextDir Data -OutputDir Entities --no-pluralize --no-data-annotations --no-onconfiguring --no-migrations --no-foreign-keys --no-relationships
+
+    **********************************************************************************************
+
+    # Run Command (Short with Context and No Pluralization and No Data Annotations and No OnConfiguring and No Migrations and No Foreign Keys and No Relationships and No Data Types)
+
+    Scaffold-DbContext 'Data Source = اسم Server; Initial Catalog = اسم DB ; Integrated Security = SSPI ; TrustServerCertificate = True;' Microsoft.EntityFrameworkCore.SqlServer -f -Context AppDbContext -ContextDir Data -OutputDir Entities --no-pluralize --no-data-annotations --no-onconfiguring --no-migrations --no-foreign-keys --no-relationships --no-data-types

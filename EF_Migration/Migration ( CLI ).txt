@@ -1,0 +1,22 @@
+﻿#1: create json file 
+
+#2: Windows Terminal (Command Prompt) 
+
+#3: Install Ef-Core tool globally
+        //    dotnet tool install --global dotnet-ef    (new)
+        //    dotnet tool update --global dotnet-ef     (to upgrade)
+         
+#4: Install Provider in the project 	
+            Microsoft.EntityFrameworkCore.SqlServer,
+	        Microsoft.Extensions.Configuration.json,
+	        Microsoft.EntityFrameworkCore.Tools,
+	        Microsoft.Extensions.Configuration
+
+#5: Run Command (Full)
+    dotnet ef migrations add [اسم لل migrations]
+
+#7: Remove migrations
+    dotnet ef migrations remove  (or) dotnet ef migrations remove --force
+
+#8: Update Database
+     dotnet ef database update
